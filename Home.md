@@ -7,7 +7,9 @@ Although there is an actual correlation between IT efforts and the organizations
 
 And Now we create an repositories about management tool and control accounts, invoices, partners, projects, and server.....
 
-Welcome To [My-Business](https://github.com/GDGSNF/My-Business)
+Welcome To [My-Business](https://github.com/GDGSNF/My-Business).
+
+If you found this repositories helpful help us and [Donate](https://paypal.me/yassertahiri)
 
 Our social Media Account:
 # Social Media account:
@@ -25,8 +27,6 @@ Our social Media Account:
   <img align="left" alt="yezz123's Reddit" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/reddit.svg" />
 </a>
 
-# Donation
 
-If you found this repositories helpful help us and [Donate](https://paypal.me/yassertahiri)
 
 <p align="center"><a href="https://github.com/yezz123"><img src="http://randojs.com/images/barsSmall.gif" alt="Animated footer bars" width="100%"/></a></p>
