@@ -35,5 +35,14 @@ Make sure `Python >= 3.6` and `pip` are installed before proceeding with the ins
 10. Enable the `Cron Jobs` using `$ python manage.py crontab add`. (You need to be logged in as the user that's running the server).
 
 You should now have a development version of the My Buisness` accessible at `localhost:8000` or `127.0.0.1:8000`.
+# Development
+
+*Always activate the virtual environment before performing operations.*
+
+- Run the server using `$ python manage.py runserver`.
+
+- Stop the server by pressing `Ctrl-C`.
+
+*If you want My Buisness to send emails to the console while developing, edit `my-buisness/common/settings.py` and replace the value of `EMAIL_BACKED` with `'django.core.mail.backends.console.EmailBackend'`. Don't forget to undo this before committing!*
 
 <p align="center"> <img src="https://miro.medium.com/max/2600/1*ZuM5Oa59qIP1mVIV8C-WUw.gif">
