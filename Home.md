@@ -9,21 +9,5 @@ And Now we create an repositories about management tool and control accounts, in
 
 Welcome To [My-Business](https://github.com/GDGSNF/My-Business).
 
-If you found this repositories helpful help us and [Donate](https://paypal.me/yassertahiri)
-
-Our social Media Account:
-# Social Media account:
-
-<a href="https://discord.gg/XXKxMpq">
-  <img align="left" alt="yezz123's Discord" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/discord.svg" />
-</a>
-<a href="https://twitter.com/THyasser1">
-  <img align="left" alt="Thyasser1 | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
-<a href="https://www.instagram.com/froggy__19/">
-  <img align="left" alt="yezz123's Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-</a>
-<a href="https://www.reddit.com/user/SVWBEIII/">
-  <img align="left" alt="yezz123's Reddit" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/reddit.svg" />
-</a>
+If you found this repositories helpful help us and [Donate](https://paypal.me/yassertahiri).
 
