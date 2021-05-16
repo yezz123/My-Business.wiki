@@ -1,4 +1,4 @@
-# Installation
+
 
 Make sure `Python >= 3.6` and `pip` are installed before proceeding with the installation instructions.
 
