@@ -1,4 +1,3 @@
-# Deployment
 
 *Follow the installation instructions before continuing. If you are running the Django server, press Control-C to close it.*
 
